@@ -1,0 +1,347 @@
+{
+  "entrySpaceId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+  "objects": {
+    "3e793204-a33a-49ae-a38d-296f6447f018": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "3e793204-a33a-49ae-a38d-296f6447f018",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/Character_speaking_Spanish_dialo__8f664486.mp4"
+        }
+      },
+      "name": "Character_speaking_Spanish_dialo__8f664486",
+      "order": 5.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        0,
+        0.081,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "476d6b1d-1835-4b7a-b9fa-978f2147ce38": {
+      "components": {},
+      "geometry": null,
+      "id": "476d6b1d-1835-4b7a-b9fa-978f2147ce38",
+      "imageTarget": {
+        "name": "ACTIVADORES_03"
+      },
+      "material": null,
+      "name": "Marcador · ACTIVADORES_03",
+      "order": 6.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "69305b64-d58c-44a3-8087-142aa405dfd8": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "69305b64-d58c-44a3-8087-142aa405dfd8",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/Character_speaking_dialogue_in_S__2669b32a.mp4"
+        }
+      },
+      "name": "Character_speaking_dialogue_in_S__2669b32a",
+      "order": 0.7612273699094958,
+      "parentId": "476d6b1d-1835-4b7a-b9fa-978f2147ce38",
+      "position": [
+        0,
+        -5.551115123125783e-17,
+        0.081
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "87e77709-e9d0-4517-8489-eb822fa92885": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "87e77709-e9d0-4517-8489-eb822fa92885",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/Turquoise_character_speaking_Lat__347f62a3.mp4"
+        }
+      },
+      "name": "Turquoise_character_speaking_Lat__347f62a3",
+      "order": 0.4207856969721604,
+      "parentId": "b4e7faa8-4933-4ba2-b883-e2599e326f79",
+      "position": [
+        0,
+        -5.551115123125783e-17,
+        0.081
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
+    },
+    "9b9731bb-16e6-4a02-8e76-a52805aef02a": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "9b9731bb-16e6-4a02-8e76-a52805aef02a",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "b4e7faa8-4933-4ba2-b883-e2599e326f79": {
+      "components": {},
+      "geometry": null,
+      "id": "b4e7faa8-4933-4ba2-b883-e2599e326f79",
+      "imageTarget": {
+        "name": "ACTIVADORES_01"
+      },
+      "material": null,
+      "name": "Marcador · ACTIVADORES_01",
+      "order": 3.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "cca56ab8-0443-43b5-a1c8-b8af27918e5b": {
+      "components": {},
+      "geometry": null,
+      "id": "cca56ab8-0443-43b5-a1c8-b8af27918e5b",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "dacd5122-8900-4af6-a95c-ccf3e9593168": {
+      "components": {},
+      "geometry": null,
+      "id": "dacd5122-8900-4af6-a95c-ccf3e9593168",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "f3694d9f-1f8b-4c51-b45b-ec4582a4b3e8": {
+      "components": {},
+      "geometry": null,
+      "id": "f3694d9f-1f8b-4c51-b45b-ec4582a4b3e8",
+      "imageTarget": {
+        "name": "ACTIVADORES_02"
+      },
+      "material": null,
+      "name": "Marcador · ACTIVADORES_02",
+      "order": 4.5,
+      "parentId": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "6ba76f63-6c44-4a77-911a-a3051da494d5": {
+      "activeCamera": "9b9731bb-16e6-4a02-8e76-a52805aef02a",
+      "id": "6ba76f63-6c44-4a77-911a-a3051da494d5",
+      "name": "Espacio principal"
+    }
+  }
+}
